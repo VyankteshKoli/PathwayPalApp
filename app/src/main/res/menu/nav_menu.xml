@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group
+        android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/nav_chatbot"
+            android:title="  Chat"
+            android:titleCondensed="Chat"
+            android:icon="@drawable/baseline_chat_24"
+            android:padding="16dp"/>
+
+        <item
+            android:id="@+id/nav_profile"
+            android:title="  Profile"
+            android:titleCondensed="Profile"
+            android:icon="@drawable/baseline_person_24"
+            android:padding="16dp"/>
+
+        <item
+            android:id="@+id/nav_about"
+            android:title="  Take Test"
+            android:titleCondensed="Take Test"
+            android:icon="@drawable/baseline_book_24"
+            android:padding="16dp"/>
+    </group>
+
+    <group
+        android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/nav_logout"
+            android:title="  Logout"
+            android:titleCondensed="Take Test"
+            android:icon="@drawable/exit"
+            android:padding="16dp"/>
+
+    </group>
+
+
+
+
+
+</menu>

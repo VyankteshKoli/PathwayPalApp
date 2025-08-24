@@ -1,0 +1,176 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/backgroundd"
+    tools:context=".personalInfo">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+
+        <LinearLayout
+            android:id="@+id/personalinfo"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_gravity="center_vertical"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="217dp"
+                android:layout_height="204dp"
+                android:layout_marginTop="-40dp"
+                android:background="@drawable/pathwaypal"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="349dp"
+                android:layout_height="236dp"
+                android:layout_marginTop="10dp"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical"
+                        tools:context=".loginpage">
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:id="@+id/EmailLayout"
+                            android:layout_width="match_parent"
+                            android:layout_height="98dp"
+                            android:layout_gravity="center"
+                            android:hint="Email"
+                            android:padding="8dp"
+                            android:textColorHint="#fff"
+                            app:startIconDrawable="@drawable/baseline_person_24"
+                            tools:ignore="TouchTargetSizseCheck">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/email"
+                                android:layout_width="300dp"
+                                android:textColor="#fff"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center" />
+
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:id="@+id/PasswordLayout"
+                            android:layout_width="match_parent"
+                            android:layout_height="100dp"
+                            android:layout_gravity="center"
+                            android:hint="Password"
+                            android:padding="8dp"
+                            android:textColor="#fff"
+                            android:textColorHint="#fff"
+                            app:counterEnabled="true"
+                            app:counterMaxLength="16"
+                            app:endIconMode="password_toggle"
+                            app:startIconDrawable="@drawable/baseline_lock_24"
+                            tools:ignore="TouchTargetSizeCheck">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/password"
+                                android:layout_width="300dp"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center"
+                                android:textColor="#fff"
+                                android:maxLength="15" />
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                    </LinearLayout>
+
+                </LinearLayout>
+            </LinearLayout>
+
+
+            <TextView
+                android:id="@+id/forgot_password"
+                android:layout_width="293dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="-20dp"
+                android:gravity="right"
+                android:text="Forgot Password"
+                android:textColor="#DAC8DEEF"
+                android:textSize="14dp"
+                android:textStyle="bold"
+                tools:ignore="TextSizeCheck" />
+
+            <TextView
+                android:id="@+id/loginBtn"
+                android:layout_width="125dp"
+                android:layout_height="50dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginStart="20dp"
+                android:layout_marginLeft="20dp"
+                android:layout_marginTop="40dp"
+                android:layout_marginEnd="20dp"
+                android:layout_marginRight="20dp"
+                android:background="@drawable/btn_shape_control"
+                android:gravity="center"
+                android:padding="10dp"
+                android:text="Login"
+                android:textColor="#D8D4D4"
+                android:textSize="20dp"
+                android:textStyle="bold"
+                tools:ignore="TextSizeCheck,TextContrastCheck"/>
+
+            <LinearLayout
+                android:layout_width="240dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="100dp">
+
+                <TextView
+                    android:id="@+id/textView6"
+                    android:layout_width="174dp"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:text="Don't have an Account ?"
+                    android:textColor="#fff"
+                    android:textSize="15dp"
+                    tools:ignore="TextSizeCheck" />
+
+                <TextView
+                    android:id="@+id/signupBtn"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:text="SIGN UP"
+                    android:textColor="#DAC8DEEF"
+                    android:textSize="16dp"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+
+
+        </LinearLayout>
+    </LinearLayout>
+
+    <ProgressBar
+        android:id="@+id/progressbar"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_centerHorizontal="true"
+        android:layout_centerVertical="true"
+        android:elevation="10px"
+        android:visibility="gone"
+        />
+
+</RelativeLayout>

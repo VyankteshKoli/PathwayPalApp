@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "543252656632",
+    "firebase_url": "https://pathwaypal-d1822-default-rtdb.firebaseio.com",
+    "project_id": "pathwaypal-d1822",
+    "storage_bucket": "pathwaypal-d1822.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:543252656632:android:0b637e52d378aa0429e60d",
+        "android_client_info": {
+          "package_name": "com.example.chatify"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCI8EJKdIb0Moij06wFY749FfhJI5YY96E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:543252656632:android:138fc3626dfc92ef29e60d",
+        "android_client_info": {
+          "package_name": "com.example.pathwaypalapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCI8EJKdIb0Moij06wFY749FfhJI5YY96E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

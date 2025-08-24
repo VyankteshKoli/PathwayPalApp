@@ -1,0 +1,407 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".test_page">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#BFBDBD"
+        android:orientation="vertical">
+
+        <androidx.appcompat.widget.Toolbar
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:background="#FF8692F7">
+
+            <ImageView
+                android:id="@+id/exit"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:src="@drawable/exit"/>
+
+        </androidx.appcompat.widget.Toolbar>
+
+
+
+        <LinearLayout
+            android:layout_width="363dp"
+            android:layout_height="match_parent"
+            android:layout_marginTop="20dp"
+            android:layout_gravity="center_horizontal"
+            android:background="@drawable/circularbordersolid"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:padding="16dp"
+            tools:ignore="MissingConstraints"
+            tools:layout_editor_absoluteX="38dp">
+
+
+            <ImageView
+                android:layout_width="103dp"
+                android:layout_height="91dp"
+                android:src="@drawable/logoblack" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:text="Pre-Counselling Test"
+                android:textColor="#424242"
+                android:textSize="21sp"
+                android:textStyle="bold" />
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="3dp"
+                android:background="#000000" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="1dp"
+                android:text="pathwaypal.in@gmail.com"
+                android:textColor="#424242"
+                android:textSize="10sp" />
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="364dp"
+            android:layout_height="120dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginStart="19dp"
+            android:layout_marginEnd="16dp"
+            android:background="@drawable/circularbordersolid"
+            android:layout_marginTop="15dp"
+            android:gravity=""
+            android:orientation="horizontal"
+            android:padding="16dp"
+            tools:ignore="MissingConstraints"
+            tools:layout_editor_absoluteX="38dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="-2dp"
+                android:text="1. Select your Education ?"
+                android:textColor="#000"
+                android:textSize="15sp" />
+
+            <RadioGroup
+                android:id="@+id/edu"
+                android:layout_width="210dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="-140dp"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal"
+                tools:ignore="InvalidId">
+
+                <RadioButton
+                    android:id="@+id/ssc"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:text="SSC"
+                    android:textColor="#000"
+                    android:textSize="12dp" />
+
+                <RadioButton
+                    android:id="@+id/hsc"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:text="HSC"
+                    android:textColor="#000"
+                    android:textSize="12dp" />
+
+                <RadioButton
+                    android:id="@+id/diploma"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:text="Diploma"
+                    android:textColor="#000"
+                    android:textSize="12dp" />
+
+                <RadioButton
+                    android:id="@+id/graduate"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="-191dp"
+                    android:layout_marginTop="37dp"
+                    android:text="Graduate"
+                    android:textColor="#000"
+                    android:textSize="12dp"
+                    tools:ignore="DuplicateIds" />
+
+                <RadioButton
+                    android:id="@+id/postgraduate"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="5dp"
+                    android:layout_marginTop="37dp"
+                    android:text="Post-Graduate"
+                    android:textColor="#000"
+                    android:textSize="12dp" />
+
+            </RadioGroup>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="364dp"
+            android:layout_height="90dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginStart="19dp"
+            android:layout_marginEnd="16dp"
+            android:background="@drawable/circularbordersolid"
+            android:layout_marginTop="5dp"
+            android:gravity=""
+            android:orientation="vertical"
+            android:padding="16dp"
+            tools:ignore="MissingConstraints"
+            tools:layout_editor_absoluteX="38dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="-2dp"
+                android:text="2. Enter your Current Profession ?"
+                android:textColor="#000"
+                android:textSize="15sp" />
+
+            <EditText
+                android:id="@+id/q2"
+                android:layout_width="328dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:hint=" Your Answer"
+                android:maxLength="15"
+                android:textColor="#2E2E2E"
+                android:textSize="11dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="364dp"
+            android:layout_height="90dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginStart="19dp"
+            android:layout_marginEnd="16dp"
+            android:background="@drawable/circularbordersolid"
+            android:layout_marginTop="5dp"
+            android:gravity=""
+            android:orientation="vertical"
+            android:padding="16dp"
+            tools:ignore="MissingConstraints"
+            tools:layout_editor_absoluteX="38dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="-2dp"
+                android:text="3. Enter your Goals for Life ?"
+                android:textColor="#000"
+                android:textSize="15sp" />
+
+            <EditText
+                android:id="@+id/q3"
+                android:layout_width="328dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:hint=" Your Answer"
+                android:textColor="#2E2E2E"
+                android:textSize="11dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="364dp"
+            android:layout_height="90dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginStart="19dp"
+            android:layout_marginEnd="16dp"
+            android:background="@drawable/circularbordersolid"
+            android:layout_marginTop="5dp"
+            android:gravity=""
+            android:orientation="vertical"
+            android:padding="16dp"
+            tools:ignore="MissingConstraints"
+            tools:layout_editor_absoluteX="38dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="-2dp"
+                android:text="4. Enter your Futes Dreams ?"
+                android:textColor="#000"
+                android:textSize="15sp" />
+
+            <EditText
+                android:id="@+id/q4"
+                android:layout_width="328dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:hint=" Your Answer"
+                android:textColor="#2E2E2E"
+                android:textSize="11dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="364dp"
+            android:layout_height="90dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginStart="19dp"
+            android:layout_marginEnd="16dp"
+            android:background="@drawable/circularbordersolid"
+            android:layout_marginTop="5dp"
+            android:gravity=""
+            android:orientation="vertical"
+            android:padding="16dp"
+            tools:ignore="MissingConstraints"
+            tools:layout_editor_absoluteX="38dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="-2dp"
+                android:text="5. Enter your Interest you Have ?"
+                android:textColor="#000"
+                android:textSize="15sp" />
+
+            <EditText
+                android:id="@+id/q5"
+                android:layout_width="328dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:hint=" Your Answer"
+                android:textColor="#2E2E2E"
+                android:textSize="11dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="364dp"
+            android:layout_height="90dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginStart="19dp"
+            android:layout_marginEnd="16dp"
+            android:background="@drawable/circularbordersolid"
+            android:layout_marginTop="5dp"
+            android:gravity=""
+            android:orientation="vertical"
+            android:padding="16dp"
+            tools:ignore="MissingConstraints"
+            tools:layout_editor_absoluteX="38dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="-2dp"
+                android:text="6. What are your Strengths ?"
+                android:textColor="#000"
+                android:textSize="15sp" />
+
+            <EditText
+                android:id="@+id/q6"
+                android:layout_width="328dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:hint=" Your Answer"
+                android:textColor="#2E2E2E"
+                android:textSize="11dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="364dp"
+            android:layout_height="90dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginStart="19dp"
+            android:layout_marginEnd="16dp"
+            android:background="@drawable/circularbordersolid"
+            android:layout_marginTop="5dp"
+            android:gravity=""
+            android:orientation="vertical"
+            android:padding="16dp"
+            tools:ignore="MissingConstraints"
+            tools:layout_editor_absoluteX="38dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="-2dp"
+                android:text="7. Enter your Hobby ?"
+                android:textColor="#000"
+                android:textSize="15sp" />
+
+            <EditText
+                android:id="@+id/q7"
+                android:layout_width="328dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:hint=" Your Answer"
+                android:textColor="#2E2E2E"
+                android:textSize="11dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="364dp"
+            android:layout_height="90dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginStart="19dp"
+            android:layout_marginEnd="16dp"
+            android:background="@drawable/circularbordersolid"
+            android:layout_marginTop="5dp"
+            android:gravity=""
+            android:orientation="vertical"
+            android:padding="16dp"
+            tools:ignore="MissingConstraints"
+            tools:layout_editor_absoluteX="38dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="-2dp"
+                android:text="8. Enter your Best Achievement in Life ?"
+                android:textColor="#000"
+                android:textSize="15sp" />
+
+            <EditText
+                android:id="@+id/q8"
+                android:layout_width="328dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:hint=" Your Answer"
+                android:textColor="#2E2E2E"
+                android:textSize="11dp" />
+
+        </LinearLayout>
+
+
+        <TextView
+            android:id="@+id/submit"
+            android:layout_width="114dp"
+            android:layout_height="44dp"
+            android:layout_marginTop="15dp"
+            android:background="@drawable/btn_shape_control"
+            android:layout_gravity="center_horizontal"
+            android:gravity="center"
+            android:text="Submit"
+            android:textColor="#FFF"
+            android:textSize="20dp"
+            tools:ignore="RtlCompat" />
+
+        <ProgressBar
+            android:id="@+id/progressbar"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_centerHorizontal="true"
+            android:layout_centerVertical="true"
+            android:elevation="10px"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+</ScrollView>

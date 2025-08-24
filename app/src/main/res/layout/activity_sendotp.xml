@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/backgroundd"
+    tools:context=".sendotp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="635dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginTop="140dp"
+        android:layout_marginBottom="4dp"
+        android:orientation="vertical"
+        tools:ignore="MissingConstraints">
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Your Phone Number"
+            android:textColor="#fff"
+            android:textSize="22dp"
+            android:gravity="center_horizontal"
+            />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Enter your Phone Number"
+            android:alpha="0.4"
+            android:layout_marginTop="10dp"
+            android:textColor="#fff"
+            android:textSize="16dp"
+            android:gravity="center_horizontal"
+            />
+
+
+        <com.google.android.material.textfield.TextInputLayout
+
+            android:layout_width="381dp"
+            android:layout_height="83dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="45dp"
+            android:hint="Mobile No"
+            android:padding="8dp"
+            android:textColor="#fff"
+            android:textColorHint="#fff"
+            app:startIconDrawable="@drawable/baseline_perm_phone_msg_24"
+            tools:ignore="TouchTargetSizeCheck">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/mobile"
+                android:layout_width="362dp"
+                android:layout_height="wrap_content"
+                android:inputType="number"
+                android:textColor="#fff"
+                android:digits="0123456789"
+                android:maxLength="10" />
+
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp">
+
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/verifyBtn"
+                android:layout_width="215dp"
+                android:layout_height="55dp"
+                android:layout_gravity="center"
+                android:layout_marginStart="20dp"
+                android:layout_marginEnd="20dp"
+                android:layout_weight="1"
+                android:background="@drawable/btn_shape_control"
+                android:maxLength="10"
+                android:text="Get OTP"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                android:textSize="20dp" />
+
+            <ProgressBar
+                android:id="@+id/progressbar"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_gravity="center"
+                android:visibility="gone"/>
+        </FrameLayout>
+
+
+    </LinearLayout>
+
+</RelativeLayout>
